@@ -1,1 +1,24 @@
-
+{
+  "schemaVersion": 1,
+  "id": "sexmod",
+  "version": "${version}",
+  "name": "SchnurriTV's Sex Mod",
+  "description": "Fabric port for Minecraft 26.3 and 26.4",
+  "authors": ["SchnurriTV"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.schnurritv.sexmod.SexMod"],
+    "client": ["com.schnurritv.sexmod.SexModClient"]
+  },
+  "mixins": [
+    "sexmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "geckolib": ">=5.5.7"
+  }
+}
